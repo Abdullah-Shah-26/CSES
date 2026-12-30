@@ -47,7 +47,6 @@ static const auto fastio = []() {
 ==========================
 
 
-
 ==========================
 */
 
@@ -76,7 +75,7 @@ void solve() {
   }
 
   cout << "YES" << endl;
-  
+
   for (int i = 1; i <= n; i++)
     cout << i << " ";
 
